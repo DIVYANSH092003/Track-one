@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#14235c">
+  <meta name="description" content="DYC TRACKONE for project, vendor, document and fabrication tracking.">
+  <title>DYC TRACKONE</title>
+  <link rel="stylesheet" href="styles.css?v=20261201-4">
+</head>
+<body>
+  <a class="skip-link" href="#view">Skip to application content</a>
+  <section id="authScreen" class="authscreen hidden"></section>
+
+  <div id="appShell">
+    <header class="top">
+      <div class="top-primary">
+        <div class="top-branding">
+          <img src="logo.png" alt="DYC TRACKONE logo" width="42" height="42">
+          <div class="brand">
+            <div class="t1">DYC TRACKONE</div>
+            <div class="t2" id="hdrProj"></div>
+          </div>
+        </div>
+        <div class="top-identity">
+          <span id="userBadge" class="userbadge"></span>
+          <button class="btn ghost hidden" id="bLogout" type="button">Log out</button>
+        </div>
+        <div class="top-controls">
+          <div class="ctxbox" id="ctxBox" aria-label="Current client and project"></div>
+          <label for="repDate">Report date <input type="date" id="repDate"></label>
+        </div>
+      </div>
+      <div class="top-secondary">
+        <div class="btngrp" aria-label="Report actions">
+          <button class="btn pri" id="bReport" type="button">Detailed report</button>
+          <button class="btn pri" id="bExport" type="button">Export Excel</button>
+          <button class="btn ghost edit-only" id="bLink" type="button">Link Excel file</button>
+          <button class="btn ghost" id="bZip" type="button">Excel + files (ZIP)</button>
+          <button class="btn ghost edit-only" id="bImport" type="button">Import Excel</button>
+          <button class="btn ghost" id="bPrint" type="button">Print / PDF</button>
+          <button class="btn ghost" id="bEmail" type="button">Copy summary</button>
+          <button class="btn ghost edit-only" id="bShare" type="button">Client copy</button>
+          <button class="btn ghost edit-only" id="bSave" type="button">Save working copy</button>
+        </div>
+        <input id="fileIn" class="hidden" type="file" accept=".xlsx">
+        <input id="legacyIn" class="hidden" type="file" accept=".html,.json,text/html,application/json">
+      </div>
+    </header>
+    <nav class="tabs" id="tabs"></nav>
+    <div id="banners"></div>
+    <div id="linkbar"></div>
+    <main id="view"></main>
+    <div id="layer"></div>
+  </div>
+
+  <script id="seed" type="application/json"></script>
+  <script src="script.js?v=20261202-9"></script>
+</body>
+</html>
